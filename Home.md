@@ -1,1 +1,1 @@
-Welcome to the algorithm wiki!
+HY의 algorithm study wiki입니다.
